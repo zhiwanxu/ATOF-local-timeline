@@ -3,6 +3,10 @@
 **Author:** Zhiwan Xu
 **Date:** May 2026
 
+## 0. Data Preparation
+
+Input data must be prepared in ROOT format with the required tree structure. For sample code and details, contact the author.
+
 ## 1. Build
 
 ```bash
