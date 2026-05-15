@@ -1,7 +1,7 @@
 # ATOF Timeline and Reconstruction
 
 **Author:** Zhiwan Xu
-**Date:** May 2026
+**Date:** May 14, 2026
 
 ## 0. Data Preparation
 
